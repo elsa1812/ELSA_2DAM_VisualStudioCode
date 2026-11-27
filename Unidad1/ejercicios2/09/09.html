@@ -1,15 +1,34 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-  
-    
     <!--JS-->
     <script src='../09/09.js'></script>
 </head>
+
 <body>
-    
+    <form name="formOrigen">
+        <h3>MONEDAS</h3>
+        Cantidad: <input type="number" name="cantidad"><br><br>
+        Moneda de origen:
+        <select name="monedaOrigen">
+            <option value="EUR">Euro(EUR)</option>
+            <option value="USD">Dolar(USD)</option>
+        </select><br>
+    </form>
+    <br>
+    <form name="formDestino">
+       Moneda de destino:
+        <select name="monedaDestino">
+            <option value="EUR">Euro(EUR)</option>
+            <option value="USD">Dolar(USD)</option>
+        </select><br>
+    </form>
+    <br>
+
+    <button onclick="convertir()">Convertir</button>
 </body>
+
 </html>
