@@ -1,15 +1,31 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-  
-    
+
+
+
     <!--JS-->
     <script src='../08/08.js'></script>
 </head>
+
 <body>
-    
+    <h3>Datos persona</h3>
+    <form name="formulario1">
+        Nombre: <input type="text" name="nombre"><br><br>
+        Edad: <input type="number" name="edad">
+
+    </form>
+    <br>
+    <form name="formulario2">
+        Peso(kg): <input type="number" name="peso"><br><br>
+        Altura(m): <input type="number" name="altura">
+
+    </form>
+    <br>
+    <button onclick="calcularIMC()">Calcular IMC</button>
 </body>
+
 </html>

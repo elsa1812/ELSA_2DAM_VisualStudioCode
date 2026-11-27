@@ -1,15 +1,29 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-  
-    
     <!--JS-->
     <script src='../07/07.js'></script>
 </head>
+
 <body>
-    
+    <form name="formulario1">
+        <h3>Persona A</h3>
+        Nombre: <input type="text" name="nombre">
+        Edad: <input type="number" name="edad">
+
+    </form>
+    <form name="formulario2">
+        <h3>Persona B</h3>
+        Nombre: <input type="text" name="nombre2">
+        Edad: <input type="number" name="edad2">
+    </form>
+
+
+    <br>
+    <input type="button" value="Comparar edades" onclick="compararEdades()">
 </body>
+
 </html>
