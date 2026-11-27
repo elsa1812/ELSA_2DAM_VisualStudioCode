@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,17 @@
     <!--JS-->
     <script src='../02/02.js'></script>
 </head>
-<body>
-    <from name="formulario1">
-        <textarea name="texto"></textarea><br><br>
-        <input type="button" value="revisar" onclick="revisar()">
 
-    </from>
-    
+<body>
+    <form name="formTexto">
+        <h3>CONTADOR DE CARACTERES</h3>
+        Texto:<br>
+        <textarea name="texto" rows="5" cols="40"></textarea><br>
+    </form>
+    <br>
+
+    <button onclick="contarCaracteres()">Contar</button>
+
 </body>
+
 </html>
