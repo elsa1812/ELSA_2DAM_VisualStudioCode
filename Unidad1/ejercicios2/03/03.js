@@ -25,7 +25,7 @@ function enviarMensaje(){
     else if(!patronTelefono.test(telefono)){
         alert("Error. El telefono debe");
     }
-    else if(mensaje.trim()=== ""){
+    else if(mesanje.trim()=== ""){
 
     }
     else{

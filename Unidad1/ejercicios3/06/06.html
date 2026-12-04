@@ -8,21 +8,22 @@
 
 
     <!--JS-->
-    <script src='../06/06.js'></script>
 </head>
 
 <body>
-    <form name="formulario1">
-        Nombre: <input type="text" name="nombre"><br><br>
-        Edad: <input type="number" name="edad"><br><br>
-        <button onclick="">Añadir usuario</button><br><br>
-        <button onclick="">Eliminar ultimo usuario</button>
-        <h3>Lista de usuarios: </h3>
-        <ul id="listaUsuarios">
-        </ul>
-
+    <form id="formulario1">
+        Nombre: <input type="text" id="nombre"><br><br>
+        Edad: <input type="text" id="edad"><br><br>
+        <button type="submit" >Añadir usuario</button><br><br>
     </form>
+    <button id="eliminarUsuario">Eliminar ultimo usuario</button>
+    <h3>Lista de usuarios: </h3>
+    <ul id="listaUsuarios"></ul>
 
+
+
+
+    <script src='../06/06.js'></script>
 </body>
 
 </html>
